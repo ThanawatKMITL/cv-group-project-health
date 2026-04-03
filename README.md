@@ -34,3 +34,22 @@ Run this cell to activate your webcam for real time detection. Press q on your k
 
 Cell 6: Metrics Logging
 Run this cell to generate batch_inference_metrics.csv. This file logs confidence scores and inference speed for each nail.
+
+## IMPORTANT CONFIGURATION NOTICE
+
+You must verify and update the file paths before running the notebooks.
+Your local machine directory will differ from the current code.
+
+Weights Configuration
+The model loads best.pt from the runs folder.
+If you move this file, you must update the path in Demo.ipynb cell one.
+Ensure the weight file path is correct to avoid a FileNotFoundError.
+
+Output Path Configuration
+Cells one and six in Demo.ipynb contain a project path.
+This path controls where the system saves detection images and CSV logs.
+You must change this path to a folder on your own computer.
+Use a relative path like ./output to ensure it works in any directory.
+
+Example change for cell six:
+Change project_directory = r"D:\Documents..." to project_directory = "output".

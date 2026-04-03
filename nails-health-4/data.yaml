@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Brittle Nails', 'Clubbing', 'Healthy Nails', 'Pale Nails', 'Yellow Nails']
+
+roboflow:
+  workspace: kmitl-cv-kdtii
+  project: nails-health-hgrq4
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/kmitl-cv-kdtii/nails-health-hgrq4/dataset/4

@@ -1,0 +1,363 @@
+2026-04-01 22:44:55,374 | INFO | Starting YOLO batch inference for Nail Health: Clubbing
+2026-04-01 22:44:56,277 | INFO | Screenshot 2026-04-01 215712.png: Detected Healthy Nails (0.90) in 44.1ms
+2026-04-01 22:44:56,277 | INFO | Screenshot 2026-04-01 215712.png: Detected Healthy Nails (0.89) in 44.1ms
+2026-04-01 22:44:56,277 | INFO | Screenshot 2026-04-01 215712.png: Detected Healthy Nails (0.86) in 44.1ms
+2026-04-01 22:44:56,277 | INFO | Screenshot 2026-04-01 215712.png: Detected Healthy Nails (0.60) in 44.1ms
+2026-04-01 22:44:56,277 | INFO | Screenshot 2026-04-01 215712.png: Detected Healthy Nails (0.47) in 44.1ms
+2026-04-01 22:44:56,277 | INFO | Screenshot 2026-04-01 215712.png: Detected Healthy Nails (0.26) in 44.1ms
+2026-04-01 22:44:56,666 | INFO | Screenshot 2026-04-01 215723.png: Detected Healthy Nails (0.94) in 7.7ms
+2026-04-01 22:44:56,667 | INFO | Screenshot 2026-04-01 215723.png: Detected Healthy Nails (0.94) in 7.7ms
+2026-04-01 22:44:56,667 | INFO | Screenshot 2026-04-01 215723.png: Detected Healthy Nails (0.93) in 7.7ms
+2026-04-01 22:44:56,667 | INFO | Screenshot 2026-04-01 215723.png: Detected Healthy Nails (0.84) in 7.7ms
+2026-04-01 22:44:56,667 | INFO | Screenshot 2026-04-01 215723.png: Detected Healthy Nails (0.76) in 7.7ms
+2026-04-01 22:44:56,667 | INFO | Screenshot 2026-04-01 215723.png: Detected Healthy Nails (0.73) in 7.7ms
+2026-04-01 22:44:56,667 | INFO | Screenshot 2026-04-01 215723.png: Detected Healthy Nails (0.65) in 7.7ms
+2026-04-01 22:44:57,040 | INFO | Screenshot 2026-04-01 215736.png: Detected Brittle Nails (0.95) in 42.9ms
+2026-04-01 22:44:57,040 | INFO | Screenshot 2026-04-01 215736.png: Detected Healthy Nails (0.86) in 42.9ms
+2026-04-01 22:44:57,040 | INFO | Screenshot 2026-04-01 215736.png: Detected Healthy Nails (0.83) in 42.9ms
+2026-04-01 22:44:57,041 | INFO | Screenshot 2026-04-01 215736.png: Detected Brittle Nails (0.52) in 42.9ms
+2026-04-01 22:44:57,382 | INFO | Screenshot 2026-04-01 215746.png: Detected Healthy Nails (0.44) in 7.7ms
+2026-04-01 22:44:57,382 | INFO | Screenshot 2026-04-01 215746.png: Detected Healthy Nails (0.35) in 7.7ms
+2026-04-01 22:44:57,742 | INFO | Screenshot 2026-04-01 215814.png: Detected Healthy Nails (0.90) in 42.0ms
+2026-04-01 22:44:57,744 | INFO | Screenshot 2026-04-01 215814.png: Detected Healthy Nails (0.89) in 42.0ms
+2026-04-01 22:44:57,744 | INFO | Screenshot 2026-04-01 215814.png: Detected Healthy Nails (0.86) in 42.0ms
+2026-04-01 22:44:57,744 | INFO | Screenshot 2026-04-01 215814.png: Detected Healthy Nails (0.58) in 42.0ms
+2026-04-01 22:44:57,744 | INFO | Screenshot 2026-04-01 215814.png: Detected Brittle Nails (0.39) in 42.0ms
+2026-04-01 22:44:58,131 | INFO | Screenshot 2026-04-01 215831.png: Detected Healthy Nails (0.77) in 41.0ms
+2026-04-01 22:44:58,132 | INFO | Screenshot 2026-04-01 215831.png: Detected Healthy Nails (0.74) in 41.0ms
+2026-04-01 22:44:58,132 | INFO | Screenshot 2026-04-01 215831.png: Detected Brittle Nails (0.72) in 41.0ms
+2026-04-01 22:44:58,132 | INFO | Screenshot 2026-04-01 215831.png: Detected Brittle Nails (0.63) in 41.0ms
+2026-04-01 22:44:58,132 | INFO | Screenshot 2026-04-01 215831.png: Detected Healthy Nails (0.41) in 41.0ms
+2026-04-01 22:44:58,507 | INFO | Screenshot 2026-04-01 215844.png: Detected Brittle Nails (0.93) in 41.7ms
+2026-04-01 22:44:58,508 | INFO | Screenshot 2026-04-01 215844.png: Detected Brittle Nails (0.87) in 41.7ms
+2026-04-01 22:44:58,508 | INFO | Screenshot 2026-04-01 215844.png: Detected Healthy Nails (0.86) in 41.7ms
+2026-04-01 22:44:58,508 | INFO | Screenshot 2026-04-01 215844.png: Detected Brittle Nails (0.74) in 41.7ms
+2026-04-01 22:44:58,850 | INFO | Screenshot 2026-04-01 215902.png: Detected Healthy Nails (0.80) in 7.8ms
+2026-04-01 22:44:58,850 | INFO | Screenshot 2026-04-01 215902.png: Detected Brittle Nails (0.48) in 7.8ms
+2026-04-01 22:44:58,850 | INFO | Screenshot 2026-04-01 215902.png: Detected Brittle Nails (0.45) in 7.8ms
+2026-04-01 22:44:59,211 | INFO | Screenshot 2026-04-01 215925.png: Detected Brittle Nails (0.91) in 8.8ms
+2026-04-01 22:44:59,211 | INFO | Screenshot 2026-04-01 215925.png: Detected Brittle Nails (0.89) in 8.8ms
+2026-04-01 22:44:59,212 | INFO | Screenshot 2026-04-01 215925.png: Detected Brittle Nails (0.80) in 8.8ms
+2026-04-01 22:44:59,212 | INFO | Screenshot 2026-04-01 215925.png: Detected Brittle Nails (0.27) in 8.8ms
+2026-04-01 22:44:59,601 | INFO | Screenshot 2026-04-01 215935.png: Detected Brittle Nails (0.87) in 44.2ms
+2026-04-01 22:44:59,601 | INFO | Screenshot 2026-04-01 215935.png: Detected Brittle Nails (0.47) in 44.2ms
+2026-04-01 22:44:59,601 | INFO | Screenshot 2026-04-01 215935.png: Detected Brittle Nails (0.27) in 44.2ms
+2026-04-01 22:44:59,947 | INFO | Screenshot 2026-04-01 220003.png: Detected Healthy Nails (0.95) in 7.4ms
+2026-04-01 22:44:59,948 | INFO | Screenshot 2026-04-01 220003.png: Detected Healthy Nails (0.89) in 7.4ms
+2026-04-01 22:44:59,948 | INFO | Screenshot 2026-04-01 220003.png: Detected Healthy Nails (0.72) in 7.4ms
+2026-04-01 22:44:59,948 | INFO | Screenshot 2026-04-01 220003.png: Detected Healthy Nails (0.36) in 7.4ms
+2026-04-01 22:45:00,288 | INFO | Screenshot 2026-04-01 220040.png: Detected Healthy Nails (0.59) in 9.1ms
+2026-04-01 22:45:00,288 | INFO | Screenshot 2026-04-01 220040.png: Detected Healthy Nails (0.38) in 9.1ms
+2026-04-01 22:45:00,662 | INFO | Screenshot 2026-04-01 220050.png: Detected Brittle Nails (0.73) in 41.7ms
+2026-04-01 22:45:00,662 | INFO | Screenshot 2026-04-01 220050.png: Detected Healthy Nails (0.56) in 41.7ms
+2026-04-01 22:45:00,662 | INFO | Screenshot 2026-04-01 220050.png: Detected Healthy Nails (0.55) in 41.7ms
+2026-04-01 22:45:00,662 | INFO | Screenshot 2026-04-01 220050.png: Detected Brittle Nails (0.36) in 41.7ms
+2026-04-01 22:45:01,167 | INFO | are-my-nails-healthy-v0-nx8idcwbz8zd1.jpg: Detected Healthy Nails (0.82) in 41.2ms
+2026-04-01 22:45:01,167 | INFO | are-my-nails-healthy-v0-nx8idcwbz8zd1.jpg: Detected Healthy Nails (0.68) in 41.2ms
+2026-04-01 22:45:01,564 | INFO | bare-nails.jpg: Detected Healthy Nails (0.80) in 6.5ms
+2026-04-01 22:45:01,564 | INFO | bare-nails.jpg: Detected Healthy Nails (0.60) in 6.5ms
+2026-04-01 22:45:01,564 | INFO | bare-nails.jpg: Detected Healthy Nails (0.59) in 6.5ms
+2026-04-01 22:45:01,565 | INFO | bare-nails.jpg: Detected Healthy Nails (0.49) in 6.5ms
+2026-04-01 22:45:01,927 | INFO | fingernails-inline.webp: Detected Healthy Nails (0.95) in 8.0ms
+2026-04-01 22:45:01,927 | INFO | fingernails-inline.webp: Detected Healthy Nails (0.91) in 8.0ms
+2026-04-01 22:45:01,927 | INFO | fingernails-inline.webp: Detected Healthy Nails (0.90) in 8.0ms
+2026-04-01 22:45:01,927 | INFO | fingernails-inline.webp: Detected Healthy Nails (0.63) in 8.0ms
+2026-04-01 22:45:02,350 | INFO | healthy-nail-tips-v0-gd8zbcah979c1.jpg: Detected Healthy Nails (0.88) in 8.1ms
+2026-04-01 22:45:02,350 | INFO | healthy-nail-tips-v0-gd8zbcah979c1.jpg: Detected Healthy Nails (0.70) in 8.1ms
+2026-04-01 22:45:02,350 | INFO | healthy-nail-tips-v0-gd8zbcah979c1.jpg: Detected Healthy Nails (0.68) in 8.1ms
+2026-04-01 22:45:02,351 | INFO | healthy-nail-tips-v0-gd8zbcah979c1.jpg: Detected Healthy Nails (0.31) in 8.1ms
+2026-04-01 22:45:02,704 | INFO | how-can-i-improve-my-nail-health-more-pictures-and-v0-BiCUpPjUAUqsdH5Aze-lAhG0oW0pdQd97J1j0Zw_JP0.webp: Detected Pale Nails (0.77) in 8.4ms
+2026-04-01 22:45:02,704 | INFO | how-can-i-improve-my-nail-health-more-pictures-and-v0-BiCUpPjUAUqsdH5Aze-lAhG0oW0pdQd97J1j0Zw_JP0.webp: Detected Healthy Nails (0.67) in 8.4ms
+2026-04-01 22:45:03,044 | INFO | images (14).jpg: Detected Brittle Nails (0.86) in 11.4ms
+2026-04-01 22:45:03,044 | INFO | images (14).jpg: Detected Brittle Nails (0.84) in 11.4ms
+2026-04-01 22:45:03,044 | INFO | images (14).jpg: Detected Brittle Nails (0.74) in 11.4ms
+2026-04-01 22:45:03,044 | INFO | images (14).jpg: Detected Brittle Nails (0.68) in 11.4ms
+2026-04-01 22:45:03,418 | INFO | oardefault.jpg: Detected Healthy Nails (0.91) in 41.6ms
+2026-04-01 22:45:03,418 | INFO | oardefault.jpg: Detected Healthy Nails (0.88) in 41.6ms
+2026-04-01 22:45:03,418 | INFO | oardefault.jpg: Detected Healthy Nails (0.88) in 41.6ms
+2026-04-01 22:45:03,418 | INFO | oardefault.jpg: Detected Healthy Nails (0.87) in 41.6ms
+2026-04-01 22:45:03,492 | INFO | Batch inference complete. Metrics saved to D:\Documents\University\Computer Vision Tech\Group Health Nail\Finish\batch_inference_metrics.csv
+2026-04-01 22:46:08,731 | INFO | Starting YOLO batch inference for Nail Health: Clubbing
+2026-04-01 22:46:09,402 | INFO | 614741_1_En_31_Fig1_HTML.jpg: Detected Brittle Nails (0.82) in 41.4ms
+2026-04-01 22:46:09,404 | INFO | 614741_1_En_31_Fig1_HTML.jpg: Detected Brittle Nails (0.56) in 41.4ms
+2026-04-01 22:46:09,404 | INFO | 614741_1_En_31_Fig1_HTML.jpg: Detected Brittle Nails (0.46) in 41.4ms
+2026-04-01 22:46:09,746 | INFO | Nailbitebad.jpg: Detected Brittle Nails (0.91) in 8.0ms
+2026-04-01 22:46:09,746 | INFO | Nailbitebad.jpg: Detected Brittle Nails (0.81) in 8.0ms
+2026-04-01 22:46:09,746 | INFO | Nailbitebad.jpg: Detected Brittle Nails (0.80) in 8.0ms
+2026-04-01 22:46:09,746 | INFO | Nailbitebad.jpg: Detected Brittle Nails (0.62) in 8.0ms
+2026-04-01 22:46:10,101 | INFO | Onicofagia_causas_03022021204056.jpg: Detected Brittle Nails (0.95) in 7.7ms
+2026-04-01 22:46:10,101 | INFO | Onicofagia_causas_03022021204056.jpg: Detected Brittle Nails (0.91) in 7.7ms
+2026-04-01 22:46:10,101 | INFO | Onicofagia_causas_03022021204056.jpg: Detected Brittle Nails (0.90) in 7.7ms
+2026-04-01 22:46:10,102 | INFO | Onicofagia_causas_03022021204056.jpg: Detected Brittle Nails (0.89) in 7.7ms
+2026-04-01 22:46:10,102 | INFO | Onicofagia_causas_03022021204056.jpg: Detected Brittle Nails (0.86) in 7.7ms
+2026-04-01 22:46:10,475 | INFO | Onychophagy.jpg: Detected Brittle Nails (0.95) in 40.9ms
+2026-04-01 22:46:10,475 | INFO | Onychophagy.jpg: Detected Brittle Nails (0.94) in 40.9ms
+2026-04-01 22:46:10,475 | INFO | Onychophagy.jpg: Detected Brittle Nails (0.91) in 40.9ms
+2026-04-01 22:46:10,475 | INFO | Onychophagy.jpg: Detected Brittle Nails (0.84) in 40.9ms
+2026-04-01 22:46:10,850 | INFO | SCOUT_Ridge_Filler_Before_After_164cde5e-1a35-4b15-85a2-a4a245cb5eb9.webp: Detected Brittle Nails (0.97) in 40.6ms
+2026-04-01 22:46:10,850 | INFO | SCOUT_Ridge_Filler_Before_After_164cde5e-1a35-4b15-85a2-a4a245cb5eb9.webp: Detected Brittle Nails (0.96) in 40.6ms
+2026-04-01 22:46:10,851 | INFO | SCOUT_Ridge_Filler_Before_After_164cde5e-1a35-4b15-85a2-a4a245cb5eb9.webp: Detected Brittle Nails (0.96) in 40.6ms
+2026-04-01 22:46:10,851 | INFO | SCOUT_Ridge_Filler_Before_After_164cde5e-1a35-4b15-85a2-a4a245cb5eb9.webp: Detected Brittle Nails (0.96) in 40.6ms
+2026-04-01 22:46:10,851 | INFO | SCOUT_Ridge_Filler_Before_After_164cde5e-1a35-4b15-85a2-a4a245cb5eb9.webp: Detected Brittle Nails (0.95) in 40.6ms
+2026-04-01 22:46:11,209 | INFO | Understanding-Nail-Damage-Causes-and-Solutions-for-Salon-Professionals_6ff23882-91f2-4ab9-bc89-1ee90cdb6316.webp: Detected Brittle Nails (0.96) in 7.9ms
+2026-04-01 22:46:11,209 | INFO | Understanding-Nail-Damage-Causes-and-Solutions-for-Salon-Professionals_6ff23882-91f2-4ab9-bc89-1ee90cdb6316.webp: Detected Brittle Nails (0.96) in 7.9ms
+2026-04-01 22:46:11,209 | INFO | Understanding-Nail-Damage-Causes-and-Solutions-for-Salon-Professionals_6ff23882-91f2-4ab9-bc89-1ee90cdb6316.webp: Detected Brittle Nails (0.96) in 7.9ms
+2026-04-01 22:46:11,210 | INFO | Understanding-Nail-Damage-Causes-and-Solutions-for-Salon-Professionals_6ff23882-91f2-4ab9-bc89-1ee90cdb6316.webp: Detected Brittle Nails (0.96) in 7.9ms
+2026-04-01 22:46:11,210 | INFO | Understanding-Nail-Damage-Causes-and-Solutions-for-Salon-Professionals_6ff23882-91f2-4ab9-bc89-1ee90cdb6316.webp: Detected Brittle Nails (0.95) in 7.9ms
+2026-04-01 22:46:11,549 | INFO | brittle-nails (1).jpg: Detected Brittle Nails (0.95) in 11.6ms
+2026-04-01 22:46:11,551 | INFO | brittle-nails (1).jpg: Detected Brittle Nails (0.95) in 11.6ms
+2026-04-01 22:46:11,551 | INFO | brittle-nails (1).jpg: Detected Brittle Nails (0.94) in 11.6ms
+2026-04-01 22:46:11,551 | INFO | brittle-nails (1).jpg: Detected Brittle Nails (0.94) in 11.6ms
+2026-04-01 22:46:11,921 | INFO | brittle-nails.jpg: Detected Brittle Nails (0.76) in 7.6ms
+2026-04-01 22:46:11,921 | INFO | brittle-nails.jpg: Detected Pale Nails (0.69) in 7.6ms
+2026-04-01 22:46:11,921 | INFO | brittle-nails.jpg: Detected Pale Nails (0.69) in 7.6ms
+2026-04-01 22:46:11,921 | INFO | brittle-nails.jpg: Detected Pale Nails (0.67) in 7.6ms
+2026-04-01 22:46:11,921 | INFO | brittle-nails.jpg: Detected Brittle Nails (0.40) in 7.6ms
+2026-04-01 22:46:11,921 | INFO | brittle-nails.jpg: Detected Brittle Nails (0.29) in 7.6ms
+2026-04-01 22:46:11,921 | INFO | brittle-nails.jpg: Detected Brittle Nails (0.29) in 7.6ms
+2026-04-01 22:46:12,251 | INFO | closeup-brittle-nails-damage-nail-260nw-1695300451.webp: Detected Brittle Nails (0.96) in 8.7ms
+2026-04-01 22:46:12,251 | INFO | closeup-brittle-nails-damage-nail-260nw-1695300451.webp: Detected Brittle Nails (0.96) in 8.7ms
+2026-04-01 22:46:12,251 | INFO | closeup-brittle-nails-damage-nail-260nw-1695300451.webp: Detected Brittle Nails (0.95) in 8.7ms
+2026-04-01 22:46:12,251 | INFO | closeup-brittle-nails-damage-nail-260nw-1695300451.webp: Detected Brittle Nails (0.93) in 8.7ms
+2026-04-01 22:46:12,251 | INFO | closeup-brittle-nails-damage-nail-260nw-1695300451.webp: Detected Brittle Nails (0.91) in 8.7ms
+2026-04-01 22:46:12,578 | INFO | depositphotos_652379164-stock-photo-close-brittle-nails-womans-hands.jpg: Detected Healthy Nails (0.96) in 9.5ms
+2026-04-01 22:46:12,578 | INFO | depositphotos_652379164-stock-photo-close-brittle-nails-womans-hands.jpg: Detected Brittle Nails (0.95) in 9.5ms
+2026-04-01 22:46:12,918 | INFO | detailed-closeup-hand-showing-brittle-600nw-2646672087.webp: Detected Brittle Nails (0.92) in 12.5ms
+2026-04-01 22:46:12,918 | INFO | detailed-closeup-hand-showing-brittle-600nw-2646672087.webp: Detected Brittle Nails (0.92) in 12.5ms
+2026-04-01 22:46:12,919 | INFO | detailed-closeup-hand-showing-brittle-600nw-2646672087.webp: Detected Brittle Nails (0.91) in 12.5ms
+2026-04-01 22:46:12,919 | INFO | detailed-closeup-hand-showing-brittle-600nw-2646672087.webp: Detected Brittle Nails (0.85) in 12.5ms
+2026-04-01 22:46:13,300 | INFO | horizontal-nail-ridges-v0-qc2t1rgc25uc1.jpg: Detected Brittle Nails (0.97) in 40.8ms
+2026-04-01 22:46:13,300 | INFO | horizontal-nail-ridges-v0-qc2t1rgc25uc1.jpg: Detected Brittle Nails (0.96) in 40.8ms
+2026-04-01 22:46:13,300 | INFO | horizontal-nail-ridges-v0-qc2t1rgc25uc1.jpg: Detected Brittle Nails (0.96) in 40.8ms
+2026-04-01 22:46:13,300 | INFO | horizontal-nail-ridges-v0-qc2t1rgc25uc1.jpg: Detected Brittle Nails (0.93) in 40.8ms
+2026-04-01 22:46:13,622 | INFO | images (2).jpg: Detected Brittle Nails (0.95) in 7.9ms
+2026-04-01 22:46:13,622 | INFO | images (2).jpg: Detected Brittle Nails (0.92) in 7.9ms
+2026-04-01 22:46:13,622 | INFO | images (2).jpg: Detected Brittle Nails (0.90) in 7.9ms
+2026-04-01 22:46:13,622 | INFO | images (2).jpg: Detected Brittle Nails (0.84) in 7.9ms
+2026-04-01 22:46:13,622 | INFO | images (2).jpg: Detected Brittle Nails (0.33) in 7.9ms
+2026-04-01 22:46:13,966 | INFO | images (3).jpg: Detected Brittle Nails (0.94) in 15.9ms
+2026-04-01 22:46:13,966 | INFO | images (3).jpg: Detected Brittle Nails (0.91) in 15.9ms
+2026-04-01 22:46:13,966 | INFO | images (3).jpg: Detected Brittle Nails (0.87) in 15.9ms
+2026-04-01 22:46:13,966 | INFO | images (3).jpg: Detected Brittle Nails (0.86) in 15.9ms
+2026-04-01 22:46:13,966 | INFO | images (3).jpg: Detected Brittle Nails (0.75) in 15.9ms
+2026-04-01 22:46:13,966 | INFO | images (3).jpg: Detected Brittle Nails (0.60) in 15.9ms
+2026-04-01 22:46:14,294 | INFO | images.jpg: Detected Brittle Nails (0.96) in 9.7ms
+2026-04-01 22:46:14,636 | INFO | istockphoto-1144713941-612x612.jpg: Detected Brittle Nails (0.93) in 11.9ms
+2026-04-01 22:46:14,637 | INFO | istockphoto-1144713941-612x612.jpg: Detected Brittle Nails (0.92) in 11.9ms
+2026-04-01 22:46:14,637 | INFO | istockphoto-1144713941-612x612.jpg: Detected Brittle Nails (0.91) in 11.9ms
+2026-04-01 22:46:14,637 | INFO | istockphoto-1144713941-612x612.jpg: Detected Brittle Nails (0.89) in 11.9ms
+2026-04-01 22:46:14,984 | INFO | need-advice-on-how-to-deal-with-weak-brittle-nails-v0-uh63zwnm9tpa1.webp: Detected Brittle Nails (0.96) in 17.3ms
+2026-04-01 22:46:14,985 | INFO | need-advice-on-how-to-deal-with-weak-brittle-nails-v0-uh63zwnm9tpa1.webp: Detected Brittle Nails (0.96) in 17.3ms
+2026-04-01 22:46:14,985 | INFO | need-advice-on-how-to-deal-with-weak-brittle-nails-v0-uh63zwnm9tpa1.webp: Detected Brittle Nails (0.96) in 17.3ms
+2026-04-01 22:46:14,985 | INFO | need-advice-on-how-to-deal-with-weak-brittle-nails-v0-uh63zwnm9tpa1.webp: Detected Brittle Nails (0.96) in 17.3ms
+2026-04-01 22:46:14,985 | INFO | need-advice-on-how-to-deal-with-weak-brittle-nails-v0-uh63zwnm9tpa1.webp: Detected Brittle Nails (0.96) in 17.3ms
+2026-04-01 22:46:15,326 | INFO | split+nails+2.webp: Detected Brittle Nails (0.95) in 10.1ms
+2026-04-01 22:46:15,384 | INFO | Batch inference complete. Metrics saved to D:\Documents\University\Computer Vision Tech\Group Health Nail\Finish\batch_inference_metrics.csv
+2026-04-01 22:46:54,892 | INFO | Starting YOLO batch inference for Nail Health: Clubbing
+2026-04-01 22:46:55,448 | INFO | 20111223165705!Finger_clubbing.JPG: Detected Healthy Nails (0.83) in 32.2ms
+2026-04-01 22:46:55,448 | INFO | 20111223165705!Finger_clubbing.JPG: Detected Healthy Nails (0.63) in 32.2ms
+2026-04-01 22:46:55,448 | INFO | 20111223165705!Finger_clubbing.JPG: Detected Healthy Nails (0.60) in 32.2ms
+2026-04-01 22:46:55,448 | INFO | 20111223165705!Finger_clubbing.JPG: Detected Healthy Nails (0.45) in 32.2ms
+2026-04-01 22:46:55,449 | INFO | 20111223165705!Finger_clubbing.JPG: Detected Healthy Nails (0.40) in 32.2ms
+2026-04-01 22:46:55,795 | WARNING | 208b1aa6310d96a994316e095ab218_big_gallery.jpeg: No detections found. Speed: 14.6ms
+2026-04-01 22:46:56,141 | INFO | 40337_2019_236_Fig1_HTML.png: Detected Brittle Nails (0.92) in 13.5ms
+2026-04-01 22:46:56,141 | INFO | 40337_2019_236_Fig1_HTML.png: Detected Brittle Nails (0.82) in 13.5ms
+2026-04-01 22:46:56,142 | INFO | 40337_2019_236_Fig1_HTML.png: Detected Brittle Nails (0.56) in 13.5ms
+2026-04-01 22:46:56,142 | INFO | 40337_2019_236_Fig1_HTML.png: Detected Brittle Nails (0.30) in 13.5ms
+2026-04-01 22:46:56,492 | INFO | 623-6_default.jpg: Detected Pale Nails (0.79) in 10.2ms
+2026-04-01 22:46:56,493 | INFO | 623-6_default.jpg: Detected Pale Nails (0.78) in 10.2ms
+2026-04-01 22:46:56,493 | INFO | 623-6_default.jpg: Detected Clubbing (0.54) in 10.2ms
+2026-04-01 22:46:56,838 | INFO | 94c5c311-8f3d-42ab-aebb-b032f53c2aa5_800x598.jpg: Detected Healthy Nails (0.64) in 12.5ms
+2026-04-01 22:46:56,838 | INFO | 94c5c311-8f3d-42ab-aebb-b032f53c2aa5_800x598.jpg: Detected Healthy Nails (0.58) in 12.5ms
+2026-04-01 22:46:57,180 | INFO | Club_and_psorisis_fee391183f15cb4d62773032fe0be92d.jpg: Detected Brittle Nails (0.54) in 14.5ms
+2026-04-01 22:46:57,524 | INFO | c8215_detail.webp: Detected Healthy Nails (0.87) in 14.8ms
+2026-04-01 22:46:57,524 | INFO | c8215_detail.webp: Detected Healthy Nails (0.85) in 14.8ms
+2026-04-01 22:46:57,524 | INFO | c8215_detail.webp: Detected Healthy Nails (0.85) in 14.8ms
+2026-04-01 22:46:57,525 | INFO | c8215_detail.webp: Detected Healthy Nails (0.83) in 14.8ms
+2026-04-01 22:46:57,525 | INFO | c8215_detail.webp: Detected Healthy Nails (0.64) in 14.8ms
+2026-04-01 22:46:57,525 | INFO | c8215_detail.webp: Detected Healthy Nails (0.62) in 14.8ms
+2026-04-01 22:46:57,525 | INFO | c8215_detail.webp: Detected Healthy Nails (0.54) in 14.8ms
+2026-04-01 22:46:57,862 | INFO | clubbed-nails.webp: Detected Clubbing (0.96) in 14.2ms
+2026-04-01 22:46:57,862 | INFO | clubbed-nails.webp: Detected Clubbing (0.91) in 14.2ms
+2026-04-01 22:46:57,862 | INFO | clubbed-nails.webp: Detected Clubbing (0.90) in 14.2ms
+2026-04-01 22:46:57,862 | INFO | clubbed-nails.webp: Detected Clubbing (0.36) in 14.2ms
+2026-04-01 22:46:58,206 | INFO | clubbing-acropachy-of-finger-tips-sue-fordscience-photo-library.jpg: Detected Pale Nails (0.86) in 14.2ms
+2026-04-01 22:46:58,206 | INFO | clubbing-acropachy-of-finger-tips-sue-fordscience-photo-library.jpg: Detected Pale Nails (0.83) in 14.2ms
+2026-04-01 22:46:58,206 | INFO | clubbing-acropachy-of-finger-tips-sue-fordscience-photo-library.jpg: Detected Pale Nails (0.74) in 14.2ms
+2026-04-01 22:46:58,206 | INFO | clubbing-acropachy-of-finger-tips-sue-fordscience-photo-library.jpg: Detected Pale Nails (0.72) in 14.2ms
+2026-04-01 22:46:58,207 | INFO | clubbing-acropachy-of-finger-tips-sue-fordscience-photo-library.jpg: Detected Pale Nails (0.72) in 14.2ms
+2026-04-01 22:46:58,207 | INFO | clubbing-acropachy-of-finger-tips-sue-fordscience-photo-library.jpg: Detected Pale Nails (0.50) in 14.2ms
+2026-04-01 22:46:58,207 | INFO | clubbing-acropachy-of-finger-tips-sue-fordscience-photo-library.jpg: Detected Pale Nails (0.50) in 14.2ms
+2026-04-01 22:46:58,207 | INFO | clubbing-acropachy-of-finger-tips-sue-fordscience-photo-library.jpg: Detected Pale Nails (0.30) in 14.2ms
+2026-04-01 22:46:58,547 | INFO | download.webp: Detected Clubbing (0.94) in 12.1ms
+2026-04-01 22:46:58,893 | INFO | hands_(1).webp: Detected Clubbing (0.88) in 14.7ms
+2026-04-01 22:46:58,893 | INFO | hands_(1).webp: Detected Brittle Nails (0.49) in 14.7ms
+2026-04-01 22:46:58,893 | INFO | hands_(1).webp: Detected Clubbing (0.30) in 14.7ms
+2026-04-01 22:46:59,234 | INFO | images (1).jpg: Detected Clubbing (0.57) in 15.3ms
+2026-04-01 22:46:59,235 | INFO | images (1).jpg: Detected Clubbing (0.43) in 15.3ms
+2026-04-01 22:46:59,235 | INFO | images (1).jpg: Detected Clubbing (0.32) in 15.3ms
+2026-04-01 22:46:59,561 | INFO | images (2).jpg: Detected Clubbing (0.95) in 10.9ms
+2026-04-01 22:46:59,562 | INFO | images (2).jpg: Detected Clubbing (0.95) in 10.9ms
+2026-04-01 22:46:59,562 | INFO | images (2).jpg: Detected Clubbing (0.94) in 10.9ms
+2026-04-01 22:46:59,562 | INFO | images (2).jpg: Detected Clubbing (0.92) in 10.9ms
+2026-04-01 22:46:59,562 | INFO | images (2).jpg: Detected Clubbing (0.92) in 10.9ms
+2026-04-01 22:46:59,562 | INFO | images (2).jpg: Detected Clubbing (0.91) in 10.9ms
+2026-04-01 22:46:59,562 | INFO | images (2).jpg: Detected Clubbing (0.91) in 10.9ms
+2026-04-01 22:46:59,562 | INFO | images (2).jpg: Detected Clubbing (0.91) in 10.9ms
+2026-04-01 22:46:59,562 | INFO | images (2).jpg: Detected Clubbing (0.90) in 10.9ms
+2026-04-01 22:46:59,904 | INFO | images (3).jpg: Detected Clubbing (0.76) in 17.0ms
+2026-04-01 22:46:59,904 | INFO | images (3).jpg: Detected Clubbing (0.74) in 17.0ms
+2026-04-01 22:46:59,905 | INFO | images (3).jpg: Detected Clubbing (0.72) in 17.0ms
+2026-04-01 22:46:59,905 | INFO | images (3).jpg: Detected Clubbing (0.44) in 17.0ms
+2026-04-01 22:47:00,234 | INFO | images (4).jpg: Detected Healthy Nails (0.78) in 9.9ms
+2026-04-01 22:47:00,574 | INFO | images.jpg: Detected Clubbing (0.97) in 10.9ms
+2026-04-01 22:47:00,574 | INFO | images.jpg: Detected Clubbing (0.95) in 10.9ms
+2026-04-01 22:47:00,574 | INFO | images.jpg: Detected Clubbing (0.95) in 10.9ms
+2026-04-01 22:47:00,574 | INFO | images.jpg: Detected Clubbing (0.86) in 10.9ms
+2026-04-01 22:47:00,919 | INFO | m_usat2_c051f001.png: Detected Pale Nails (0.96) in 20.0ms
+2026-04-01 22:47:00,919 | INFO | m_usat2_c051f001.png: Detected Pale Nails (0.96) in 20.0ms
+2026-04-01 22:47:00,920 | INFO | m_usat2_c051f001.png: Detected Pale Nails (0.95) in 20.0ms
+2026-04-01 22:47:00,920 | INFO | m_usat2_c051f001.png: Detected Pale Nails (0.95) in 20.0ms
+2026-04-01 22:47:00,920 | INFO | m_usat2_c051f001.png: Detected Pale Nails (0.70) in 20.0ms
+2026-04-01 22:47:01,247 | INFO | right-hand-patient-congenital-cyanotic-260nw-1391831309.webp: Detected Brittle Nails (0.63) in 12.2ms
+2026-04-01 22:47:01,247 | INFO | right-hand-patient-congenital-cyanotic-260nw-1391831309.webp: Detected Brittle Nails (0.56) in 12.2ms
+2026-04-01 22:47:01,247 | INFO | right-hand-patient-congenital-cyanotic-260nw-1391831309.webp: Detected Brittle Nails (0.31) in 12.2ms
+2026-04-01 22:47:01,589 | INFO | thumb.jpg: Detected Clubbing (0.80) in 19.1ms
+2026-04-01 22:47:01,628 | INFO | Batch inference complete. Metrics saved to D:\Documents\University\Computer Vision Tech\Group Health Nail\Finish\batch_inference_metrics.csv
+2026-04-01 22:47:28,672 | INFO | Starting YOLO batch inference for Nail Health: Clubbing
+2026-04-01 22:47:29,182 | INFO | 10.jpg: Detected Brittle Nails (0.95) in 10.9ms
+2026-04-01 22:47:29,182 | INFO | 10.jpg: Detected Brittle Nails (0.91) in 10.9ms
+2026-04-01 22:47:29,182 | INFO | 10.jpg: Detected Brittle Nails (0.60) in 10.9ms
+2026-04-01 22:47:29,182 | INFO | 10.jpg: Detected Pale Nails (0.37) in 10.9ms
+2026-04-01 22:47:29,550 | INFO | 11.jpg: Detected Brittle Nails (0.89) in 11.1ms
+2026-04-01 22:47:29,550 | INFO | 11.jpg: Detected Brittle Nails (0.77) in 11.1ms
+2026-04-01 22:47:29,550 | INFO | 11.jpg: Detected Brittle Nails (0.68) in 11.1ms
+2026-04-01 22:47:29,550 | INFO | 11.jpg: Detected Brittle Nails (0.63) in 11.1ms
+2026-04-01 22:47:29,902 | INFO | 12.jpg: Detected Brittle Nails (0.98) in 14.1ms
+2026-04-01 22:47:29,902 | INFO | 12.jpg: Detected Brittle Nails (0.65) in 14.1ms
+2026-04-01 22:47:29,902 | INFO | 12.jpg: Detected Brittle Nails (0.45) in 14.1ms
+2026-04-01 22:47:30,229 | INFO | 13.jpg: Detected Pale Nails (0.97) in 9.6ms
+2026-04-01 22:47:30,617 | INFO | 14.jpg: Detected Pale Nails (0.97) in 51.6ms
+2026-04-01 22:47:30,961 | INFO | 15.jpg: Detected Pale Nails (0.98) in 14.4ms
+2026-04-01 22:47:31,334 | INFO | 16.jpg: Detected Pale Nails (0.97) in 42.0ms
+2026-04-01 22:47:31,676 | INFO | 17.jpg: Detected Healthy Nails (0.96) in 20.0ms
+2026-04-01 22:47:32,019 | INFO | 18.jpg: Detected Healthy Nails (0.94) in 16.9ms
+2026-04-01 22:47:32,362 | INFO | 19.jpg: Detected Healthy Nails (0.93) in 17.3ms
+2026-04-01 22:47:32,705 | INFO | 20.jpg: Detected Healthy Nails (0.95) in 16.1ms
+2026-04-01 22:47:33,062 | INFO | 3.jpg: Detected Pale Nails (0.95) in 12.2ms
+2026-04-01 22:47:33,062 | INFO | 3.jpg: Detected Brittle Nails (0.72) in 12.2ms
+2026-04-01 22:47:33,435 | INFO | 4.jpg: Detected Pale Nails (0.98) in 40.3ms
+2026-04-01 22:47:33,435 | INFO | 4.jpg: Detected Pale Nails (0.97) in 40.3ms
+2026-04-01 22:47:33,435 | INFO | 4.jpg: Detected Healthy Nails (0.77) in 40.3ms
+2026-04-01 22:47:33,792 | WARNING | 5.jpeg: No detections found. Speed: 9.5ms
+2026-04-01 22:47:34,135 | INFO | 6.jpg: Detected Pale Nails (0.98) in 11.0ms
+2026-04-01 22:47:34,135 | INFO | 6.jpg: Detected Pale Nails (0.97) in 11.0ms
+2026-04-01 22:47:34,135 | INFO | 6.jpg: Detected Pale Nails (0.96) in 11.0ms
+2026-04-01 22:47:34,526 | INFO | 8.jpg: Detected Pale Nails (0.98) in 15.1ms
+2026-04-01 22:47:34,526 | INFO | 8.jpg: Detected Pale Nails (0.97) in 15.1ms
+2026-04-01 22:47:34,884 | INFO | 9.jpg: Detected Brittle Nails (0.91) in 16.3ms
+2026-04-01 22:47:34,884 | INFO | 9.jpg: Detected Brittle Nails (0.90) in 16.3ms
+2026-04-01 22:47:34,884 | INFO | 9.jpg: Detected Brittle Nails (0.88) in 16.3ms
+2026-04-01 22:47:34,884 | INFO | 9.jpg: Detected Brittle Nails (0.73) in 16.3ms
+2026-04-01 22:47:34,918 | INFO | Batch inference complete. Metrics saved to D:\Documents\University\Computer Vision Tech\Group Health Nail\Finish\batch_inference_metrics.csv
+2026-04-01 22:50:07,645 | INFO | Starting YOLO batch inference for Nail Health: Clubbing
+2026-04-01 22:50:08,156 | INFO | 153507710.jpg: Detected Healthy Nails (0.72) in 12.2ms
+2026-04-01 22:50:08,156 | INFO | 153507710.jpg: Detected Brittle Nails (0.62) in 12.2ms
+2026-04-01 22:50:08,156 | INFO | 153507710.jpg: Detected Healthy Nails (0.46) in 12.2ms
+2026-04-01 22:50:08,515 | INFO | 485258_1_En_1_Fig1_HTML.png: Detected Brittle Nails (0.93) in 11.7ms
+2026-04-01 22:50:08,515 | INFO | 485258_1_En_1_Fig1_HTML.png: Detected Yellow Nails (0.92) in 11.7ms
+2026-04-01 22:50:08,515 | INFO | 485258_1_En_1_Fig1_HTML.png: Detected Brittle Nails (0.90) in 11.7ms
+2026-04-01 22:50:08,516 | INFO | 485258_1_En_1_Fig1_HTML.png: Detected Yellow Nails (0.88) in 11.7ms
+2026-04-01 22:50:08,516 | INFO | 485258_1_En_1_Fig1_HTML.png: Detected Brittle Nails (0.87) in 11.7ms
+2026-04-01 22:50:08,516 | INFO | 485258_1_En_1_Fig1_HTML.png: Detected Yellow Nails (0.80) in 11.7ms
+2026-04-01 22:50:08,516 | INFO | 485258_1_En_1_Fig1_HTML.png: Detected Yellow Nails (0.77) in 11.7ms
+2026-04-01 22:50:08,516 | INFO | 485258_1_En_1_Fig1_HTML.png: Detected Yellow Nails (0.49) in 11.7ms
+2026-04-01 22:50:08,516 | INFO | 485258_1_En_1_Fig1_HTML.png: Detected Yellow Nails (0.49) in 11.7ms
+2026-04-01 22:50:08,880 | INFO | B9780702052354002519_u251-001-9780702052354.jpg: Detected Yellow Nails (0.84) in 16.4ms
+2026-04-01 22:50:08,881 | INFO | B9780702052354002519_u251-001-9780702052354.jpg: Detected Yellow Nails (0.57) in 16.4ms
+2026-04-01 22:50:08,881 | INFO | B9780702052354002519_u251-001-9780702052354.jpg: Detected Yellow Nails (0.44) in 16.4ms
+2026-04-01 22:50:09,244 | INFO | ONYCHIA1.jpg: Detected Brittle Nails (0.94) in 18.4ms
+2026-04-01 22:50:09,244 | INFO | ONYCHIA1.jpg: Detected Brittle Nails (0.91) in 18.4ms
+2026-04-01 22:50:09,602 | INFO | Yellowish-discolouration-of-the-fi-ngernails_Q320.webp: Detected Yellow Nails (0.71) in 15.2ms
+2026-04-01 22:50:09,602 | INFO | Yellowish-discolouration-of-the-fi-ngernails_Q320.webp: Detected Yellow Nails (0.69) in 15.2ms
+2026-04-01 22:50:09,602 | INFO | Yellowish-discolouration-of-the-fi-ngernails_Q320.webp: Detected Yellow Nails (0.42) in 15.2ms
+2026-04-01 22:50:09,602 | INFO | Yellowish-discolouration-of-the-fi-ngernails_Q320.webp: Detected Yellow Nails (0.30) in 15.2ms
+2026-04-01 22:50:09,602 | INFO | Yellowish-discolouration-of-the-fi-ngernails_Q320.webp: Detected Yellow Nails (0.30) in 15.2ms
+2026-04-01 22:50:09,947 | WARNING | images (1).jpg: No detections found. Speed: 10.7ms
+2026-04-01 22:50:10,289 | INFO | images (10).jpg: Detected Yellow Nails (0.61) in 17.8ms
+2026-04-01 22:50:10,289 | INFO | images (10).jpg: Detected Yellow Nails (0.35) in 17.8ms
+2026-04-01 22:50:10,633 | INFO | images (11).jpg: Detected Yellow Nails (0.98) in 13.8ms
+2026-04-01 22:50:10,633 | INFO | images (11).jpg: Detected Yellow Nails (0.97) in 13.8ms
+2026-04-01 22:50:10,633 | INFO | images (11).jpg: Detected Yellow Nails (0.97) in 13.8ms
+2026-04-01 22:50:10,633 | INFO | images (11).jpg: Detected Yellow Nails (0.97) in 13.8ms
+2026-04-01 22:50:10,633 | INFO | images (11).jpg: Detected Yellow Nails (0.96) in 13.8ms
+2026-04-01 22:50:10,976 | INFO | images (12).jpg: Detected Yellow Nails (0.98) in 11.0ms
+2026-04-01 22:50:10,976 | INFO | images (12).jpg: Detected Yellow Nails (0.97) in 11.0ms
+2026-04-01 22:50:10,976 | INFO | images (12).jpg: Detected Yellow Nails (0.97) in 11.0ms
+2026-04-01 22:50:10,976 | INFO | images (12).jpg: Detected Yellow Nails (0.97) in 11.0ms
+2026-04-01 22:50:10,976 | INFO | images (12).jpg: Detected Yellow Nails (0.96) in 11.0ms
+2026-04-01 22:50:11,317 | WARNING | images (13).jpg: No detections found. Speed: 15.8ms
+2026-04-01 22:50:11,664 | INFO | images (2).jpg: Detected Yellow Nails (0.95) in 20.8ms
+2026-04-01 22:50:11,664 | INFO | images (2).jpg: Detected Yellow Nails (0.53) in 20.8ms
+2026-04-01 22:50:12,005 | INFO | images (3).jpg: Detected Brittle Nails (0.91) in 14.3ms
+2026-04-01 22:50:12,005 | INFO | images (3).jpg: Detected Brittle Nails (0.87) in 14.3ms
+2026-04-01 22:50:12,006 | INFO | images (3).jpg: Detected Brittle Nails (0.79) in 14.3ms
+2026-04-01 22:50:12,006 | INFO | images (3).jpg: Detected Brittle Nails (0.68) in 14.3ms
+2026-04-01 22:50:12,006 | INFO | images (3).jpg: Detected Yellow Nails (0.55) in 14.3ms
+2026-04-01 22:50:12,006 | INFO | images (3).jpg: Detected Yellow Nails (0.52) in 14.3ms
+2026-04-01 22:50:12,006 | INFO | images (3).jpg: Detected Brittle Nails (0.43) in 14.3ms
+2026-04-01 22:50:12,006 | INFO | images (3).jpg: Detected Yellow Nails (0.25) in 14.3ms
+2026-04-01 22:50:12,348 | WARNING | images (4).jpg: No detections found. Speed: 12.2ms
+2026-04-01 22:50:12,691 | INFO | images (5).jpg: Detected Yellow Nails (0.94) in 16.6ms
+2026-04-01 22:50:12,691 | INFO | images (5).jpg: Detected Yellow Nails (0.81) in 16.6ms
+2026-04-01 22:50:12,691 | INFO | images (5).jpg: Detected Yellow Nails (0.73) in 16.6ms
+2026-04-01 22:50:12,692 | INFO | images (5).jpg: Detected Yellow Nails (0.69) in 16.6ms
+2026-04-01 22:50:12,692 | INFO | images (5).jpg: Detected Yellow Nails (0.53) in 16.6ms
+2026-04-01 22:50:13,034 | INFO | images (6).jpg: Detected Yellow Nails (0.97) in 17.4ms
+2026-04-01 22:50:13,035 | INFO | images (6).jpg: Detected Yellow Nails (0.96) in 17.4ms
+2026-04-01 22:50:13,035 | INFO | images (6).jpg: Detected Yellow Nails (0.96) in 17.4ms
+2026-04-01 22:50:13,378 | INFO | images (7).jpg: Detected Yellow Nails (0.61) in 13.3ms
+2026-04-01 22:50:13,378 | INFO | images (7).jpg: Detected Brittle Nails (0.49) in 13.3ms
+2026-04-01 22:50:13,718 | INFO | images (8).jpg: Detected Brittle Nails (0.77) in 15.0ms
+2026-04-01 22:50:13,718 | INFO | images (8).jpg: Detected Brittle Nails (0.60) in 15.0ms
+2026-04-01 22:50:14,059 | INFO | images (9).jpg: Detected Yellow Nails (0.92) in 15.7ms
+2026-04-01 22:50:14,059 | INFO | images (9).jpg: Detected Yellow Nails (0.87) in 15.7ms
+2026-04-01 22:50:14,059 | INFO | images (9).jpg: Detected Yellow Nails (0.83) in 15.7ms
+2026-04-01 22:50:14,059 | INFO | images (9).jpg: Detected Yellow Nails (0.47) in 15.7ms
+2026-04-01 22:50:14,059 | INFO | images (9).jpg: Detected Yellow Nails (0.39) in 15.7ms
+2026-04-01 22:50:14,059 | INFO | images (9).jpg: Detected Yellow Nails (0.29) in 15.7ms
+2026-04-01 22:50:14,402 | INFO | images.jpg: Detected Clubbing (0.94) in 14.8ms
+2026-04-01 22:50:14,402 | INFO | images.jpg: Detected Clubbing (0.72) in 14.8ms
+2026-04-01 22:50:14,402 | INFO | images.jpg: Detected Clubbing (0.68) in 14.8ms
+2026-04-01 22:50:14,763 | INFO | yellow-nail-syndrome-0001__FillWzEyMDAsNjI4XQ.jpg: Detected Brittle Nails (0.81) in 9.7ms
+2026-04-01 22:50:14,763 | INFO | yellow-nail-syndrome-0001__FillWzEyMDAsNjI4XQ.jpg: Detected Brittle Nails (0.62) in 9.7ms
+2026-04-01 22:50:14,763 | INFO | yellow-nail-syndrome-0001__FillWzEyMDAsNjI4XQ.jpg: Detected Brittle Nails (0.51) in 9.7ms
+2026-04-01 22:50:14,812 | INFO | Batch inference complete. Metrics saved to D:\Documents\University\Computer Vision Tech\Group Health Nail\Finish\batch_inference_metrics.csv
+2026-04-01 23:21:54,220 | INFO | Starting YOLO batch inference for Nail Health: Clubbing
+2026-04-01 23:21:54,759 | INFO | 10.jpg: Detected Pale Nails (0.97) in 32.6ms
+2026-04-01 23:21:55,113 | INFO | 11.jpg: Detected Pale Nails (0.87) in 12.8ms
+2026-04-01 23:21:55,442 | INFO | 12.jpg: Detected Brittle Nails (0.98) in 12.3ms
+2026-04-01 23:21:55,442 | INFO | 12.jpg: Detected Brittle Nails (0.65) in 12.3ms
+2026-04-01 23:21:55,442 | INFO | 12.jpg: Detected Brittle Nails (0.45) in 12.3ms
+2026-04-01 23:21:55,769 | INFO | 13.jpg: Detected Pale Nails (0.97) in 11.9ms
+2026-04-01 23:21:56,112 | INFO | 14.jpg: Detected Pale Nails (0.97) in 15.5ms
+2026-04-01 23:21:56,438 | INFO | 15.jpg: Detected Pale Nails (0.98) in 10.8ms
+2026-04-01 23:21:56,780 | INFO | 16.jpg: Detected Pale Nails (0.97) in 20.1ms
+2026-04-01 23:21:57,122 | INFO | 17.jpg: Detected Healthy Nails (0.96) in 20.4ms
+2026-04-01 23:21:57,467 | INFO | 18.jpg: Detected Healthy Nails (0.94) in 20.7ms
+2026-04-01 23:21:57,810 | INFO | 19.jpg: Detected Healthy Nails (0.93) in 19.6ms
+2026-04-01 23:21:58,152 | INFO | 2.jpg: Detected Pale Nails (0.97) in 20.9ms
+2026-04-01 23:21:58,494 | INFO | 20.jpg: Detected Healthy Nails (0.95) in 13.7ms
+2026-04-01 23:21:58,838 | INFO | 3.jpg: Detected Pale Nails (0.95) in 15.6ms
+2026-04-01 23:21:58,838 | INFO | 3.jpg: Detected Brittle Nails (0.72) in 15.6ms
+2026-04-01 23:21:59,181 | INFO | 4.jpg: Detected Pale Nails (0.98) in 15.4ms
+2026-04-01 23:21:59,181 | INFO | 4.jpg: Detected Pale Nails (0.97) in 15.4ms
+2026-04-01 23:21:59,181 | INFO | 4.jpg: Detected Healthy Nails (0.77) in 15.4ms
+2026-04-01 23:21:59,524 | INFO | 5.jpg: Detected Pale Nails (0.95) in 15.8ms
+2026-04-01 23:21:59,867 | INFO | 6.jpg: Detected Pale Nails (0.98) in 16.1ms
+2026-04-01 23:21:59,868 | INFO | 6.jpg: Detected Pale Nails (0.97) in 16.1ms
+2026-04-01 23:21:59,868 | INFO | 6.jpg: Detected Pale Nails (0.96) in 16.1ms
+2026-04-01 23:22:00,228 | INFO | 8.jpg: Detected Pale Nails (0.98) in 18.4ms
+2026-04-01 23:22:00,228 | INFO | 8.jpg: Detected Pale Nails (0.97) in 18.4ms
+2026-04-01 23:22:00,568 | INFO | 9.jpg: Detected Pale Nails (0.87) in 16.9ms
+2026-04-01 23:22:00,605 | INFO | Batch inference complete. Metrics saved to D:\Documents\University\Computer Vision Tech\Group Health Nail\Finish\batch_inference_metrics.csv
